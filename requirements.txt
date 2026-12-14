@@ -2,5 +2,5 @@
 # After running pip install, download the required browser binaries using:
 # playwright install chromium
 
-playwright==1.65.2
+playwright==1.65.3
 playwright-stealth==2.0.3
